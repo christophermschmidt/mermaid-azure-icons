@@ -67,6 +67,9 @@ When generating an architecture diagram:
 
 | Slug | Service |
 |------|---------|
+| action | Action |
+| action-40 | Action 40 |
+| action-64 | Action 64 |
 | add-pipeline-20-non-item | Add Pipeline 20 Non Item |
 | add-pipeline-24-non-item | Add Pipeline 24 Non Item |
 | add-pipeline-32-non-item | Add Pipeline 32 Non Item |
@@ -464,6 +467,24 @@ When generating an architecture diagram:
 | database-dismiss-20-regular | Database Dismiss 20 Regular |
 | database-globe-20-filled | Database Globe 20 Filled |
 | database-globe-20-regular | Database Globe 20 Regular |
+| database-hub-16-color | Database Hub 16 Color |
+| database-hub-16-filled | Database Hub 16 Filled |
+| database-hub-16-regular | Database Hub 16 Regular |
+| database-hub-20-color | Database Hub 20 Color |
+| database-hub-20-filled | Database Hub 20 Filled |
+| database-hub-20-regular | Database Hub 20 Regular |
+| database-hub-24-color | Database Hub 24 Color |
+| database-hub-24-filled | Database Hub 24 Filled |
+| database-hub-24-regular | Database Hub 24 Regular |
+| database-hub-28-color | Database Hub 28 Color |
+| database-hub-28-filled | Database Hub 28 Filled |
+| database-hub-28-regular | Database Hub 28 Regular |
+| database-hub-32-color | Database Hub 32 Color |
+| database-hub-32-filled | Database Hub 32 Filled |
+| database-hub-32-regular | Database Hub 32 Regular |
+| database-hub-48-color | Database Hub 48 Color |
+| database-hub-48-filled | Database Hub 48 Filled |
+| database-hub-48-regular | Database Hub 48 Regular |
 | database-kql-20-filled | Database Kql 20 Filled |
 | database-kql-20-regular | Database Kql 20 Regular |
 | database-kql-24-filled | Database Kql 24 Filled |
@@ -719,6 +740,12 @@ When generating an architecture diagram:
 | fabric-48-color | Fabric 48 Color |
 | fabric-48-filled | Fabric 48 Filled |
 | fabric-48-regular | Fabric 48 Regular |
+| fabric-apps | Fabric Apps |
+| fabric-apps-40 | Fabric Apps 40 |
+| fabric-apps-64 | Fabric Apps 64 |
+| feature-store | Feature Store |
+| feature-store-40 | Feature Store 40 |
+| feature-store-64 | Feature Store 64 |
 | filter-settings-20-filled | Filter Settings 20 Filled |
 | filter-settings-20-regular | Filter Settings 20 Regular |
 | folder-20-non-item | Folder 20 Non Item |
@@ -729,15 +756,22 @@ When generating an architecture diagram:
 | folder-64-non-item | Folder 64 Non Item |
 | folder-open-data-bar-20-filled | Folder Open Data Bar 20 Filled |
 | folder-open-data-bar-20-regular | Folder Open Data Bar 20 Regular |
+| folder-search-shortcut-16-filled | Folder Search Shortcut 16 Filled |
+| folder-search-shortcut-16-regular | Folder Search Shortcut 16 Regular |
+| folder-search-shortcut-20-filled | Folder Search Shortcut 20 Filled |
+| folder-search-shortcut-20-regular | Folder Search Shortcut 20 Regular |
 | folder-share-20-filled | Folder Share 20 Filled |
 | folder-share-20-regular | Folder Share 20 Regular |
+| folder-shortcut-16-filled | Folder Shortcut 16 Filled |
+| folder-shortcut-16-regular | Folder Shortcut 16 Regular |
+| folder-shortcut-20-filled | Folder Shortcut 20 Filled |
+| folder-shortcut-20-regular | Folder Shortcut 20 Regular |
 | folder-table-16-filled | Folder Table 16 Filled |
 | folder-table-16-regular | Folder Table 16 Regular |
 | folder-table-20-filled | Folder Table 20 Filled |
 | folder-table-20-regular | Folder Table 20 Regular |
 | folder-table-24-filled | Folder Table 24 Filled |
 | folder-table-24-regular | Folder Table 24 Regular |
-| function-set | Function Set |
 | function-set-16-filled | Function Set 16 Filled |
 | function-set-16-regular | Function Set 16 Regular |
 | function-set-20-filled | Function Set 20 Filled |
@@ -746,8 +780,6 @@ When generating an architecture diagram:
 | function-set-24-regular | Function Set 24 Regular |
 | function-set-32-filled | Function Set 32 Filled |
 | function-set-32-regular | Function Set 32 Regular |
-| function-set-40 | Function Set 40 |
-| function-set-64 | Function Set 64 |
 | funnel-20-filled | Funnel 20 Filled |
 | funnel-20-regular | Funnel 20 Regular |
 | funnel-add-20-filled | Funnel Add 20 Filled |
@@ -923,17 +955,27 @@ When generating an architecture diagram:
 | lock-closed-sql-16-regular | Lock Closed Sql 16 Regular |
 | lock-closed-sql-20-filled | Lock Closed Sql 20 Filled |
 | lock-closed-sql-20-regular | Lock Closed Sql 20 Regular |
+| managed-identity | Managed Identity |
+| managed-identity-40 | Managed Identity 40 |
+| managed-identity-64 | Managed Identity 64 |
+| map-pitch-16-filled | Map Pitch 16 Filled |
+| map-pitch-16-regular | Map Pitch 16 Regular |
+| map-pitch-20-filled | Map Pitch 20 Filled |
+| map-pitch-20-regular | Map Pitch 20 Regular |
 | match-category-20-filled | Match Category 20 Filled |
 | match-category-20-regular | Match Category 20 Regular |
 | metric-sets | Metric Sets |
 | metric-sets-40 | Metric Sets 40 |
 | metric-sets-64 | Metric Sets 64 |
 | mirrored-catalog | Mirrored Catalog |
+| mirrored-catalog-40 | Mirrored Catalog 40 |
 | mirrored-catalog-64 | Mirrored Catalog 64 |
-| mirrored-catalog-65 | Mirrored Catalog 65 |
 | mirrored-generic-database | Mirrored Generic Database |
 | mirrored-generic-database-40 | Mirrored Generic Database 40 |
 | mirrored-generic-database-64 | Mirrored Generic Database 64 |
+| mirrored-generic-storage | Mirrored Generic Storage |
+| mirrored-generic-storage-40 | Mirrored Generic Storage 40 |
+| mirrored-generic-storage-64 | Mirrored Generic Storage 64 |
 | mobile-report | Mobile Report |
 | mobile-report-40 | Mobile Report 40 |
 | mobile-report-64 | Mobile Report 64 |
@@ -1034,8 +1076,13 @@ When generating an architecture diagram:
 | planning | Planning |
 | planning-40 | Planning 40 |
 | planning-64 | Planning 64 |
+| policy-16-multi-color | Policy 16 Multi Color |
+| policy-20-multi-color | Policy 20 Multi Color |
 | polygon-20-filled | Polygon 20 Filled |
 | polygon-20-regular | Polygon 20 Regular |
+| postgre-sql-database | Postgre Sql Database |
+| postgre-sql-database-40 | Postgre Sql Database 40 |
+| postgre-sql-database-64 | Postgre Sql Database 64 |
 | power-bi-16-color | Power Bi 16 Color |
 | power-bi-16-filled | Power Bi 16 Filled |
 | power-bi-16-regular | Power Bi 16 Regular |
@@ -1086,6 +1133,24 @@ When generating an architecture diagram:
 | purview-48-color | Purview 48 Color |
 | purview-48-filled | Purview 48 Filled |
 | purview-48-regular | Purview 48 Regular |
+| rayfin-16-color | Rayfin 16 Color |
+| rayfin-16-filled | Rayfin 16 Filled |
+| rayfin-16-regular | Rayfin 16 Regular |
+| rayfin-20-color | Rayfin 20 Color |
+| rayfin-20-filled | Rayfin 20 Filled |
+| rayfin-20-regular | Rayfin 20 Regular |
+| rayfin-24-color | Rayfin 24 Color |
+| rayfin-24-filled | Rayfin 24 Filled |
+| rayfin-24-regular | Rayfin 24 Regular |
+| rayfin-28-color | Rayfin 28 Color |
+| rayfin-28-filled | Rayfin 28 Filled |
+| rayfin-28-regular | Rayfin 28 Regular |
+| rayfin-32-color | Rayfin 32 Color |
+| rayfin-32-filled | Rayfin 32 Filled |
+| rayfin-32-regular | Rayfin 32 Regular |
+| rayfin-48-color | Rayfin 48 Color |
+| rayfin-48-filled | Rayfin 48 Filled |
+| rayfin-48-regular | Rayfin 48 Regular |
 | rdl-report | Rdl Report |
 | rdl-report-40 | Rdl Report 40 |
 | rdl-report-64 | Rdl Report 64 |
@@ -1136,6 +1201,10 @@ When generating an architecture diagram:
 | rectangle-multiple-arrow-curved-right-20-regular | Rectangle Multiple Arrow Curved Right 20 Regular |
 | rectangle-multiple-diff-20-filled | Rectangle Multiple Diff 20 Filled |
 | rectangle-multiple-diff-20-regular | Rectangle Multiple Diff 20 Regular |
+| replay-flip-16-filled | Replay Flip 16 Filled |
+| replay-flip-16-regular | Replay Flip 16 Regular |
+| replay-flip-20-filled | Replay Flip 20 Filled |
+| replay-flip-20-regular | Replay Flip 20 Regular |
 | report | Report |
 | report-40 | Report 40 |
 | report-64 | Report 64 |
@@ -1145,6 +1214,8 @@ When generating an architecture diagram:
 | restricted-scorecard | Restricted Scorecard |
 | restricted-scorecard-40 | Restricted Scorecard 40 |
 | restricted-scorecard-64 | Restricted Scorecard 64 |
+| restriction-16-multi-color | Restriction 16 Multi Color |
+| restriction-20-multi-color | Restriction 20 Multi Color |
 | retail | Retail |
 | retail-40 | Retail 40 |
 | retail-64 | Retail 64 |
@@ -1199,6 +1270,27 @@ When generating an architecture diagram:
 | semantic-model-64 | Semantic Model 64 |
 | send-circle-20-filled | Send Circle 20 Filled |
 | send-circle-20-regular | Send Circle 20 Regular |
+| sensitivity-label-confidential-16-multi-color | Sensitivity Label Confidential 16 Multi Color |
+| sensitivity-label-confidential-20-multi-color | Sensitivity Label Confidential 20 Multi Color |
+| sensitivity-label-confidential-24-multi-color | Sensitivity Label Confidential 24 Multi Color |
+| sensitivity-label-confidential-protected-16-multi-color | Sensitivity Label Confidential Protected 16 Multi Color |
+| sensitivity-label-confidential-protected-20-multi-color | Sensitivity Label Confidential Protected 20 Multi Color |
+| sensitivity-label-confidential-protected-24-multi-color | Sensitivity Label Confidential Protected 24 Multi Color |
+| sensitivity-label-general-16-multi-color | Sensitivity Label General 16 Multi Color |
+| sensitivity-label-general-20-multi-color | Sensitivity Label General 20 Multi Color |
+| sensitivity-label-general-24-multi-color | Sensitivity Label General 24 Multi Color |
+| sensitivity-label-highly-confidential-16-multi-color | Sensitivity Label Highly Confidential 16 Multi Color |
+| sensitivity-label-highly-confidential-20-multi-color | Sensitivity Label Highly Confidential 20 Multi Color |
+| sensitivity-label-highly-confidential-24-multi-color | Sensitivity Label Highly Confidential 24 Multi Color |
+| sensitivity-label-highly-confidential-protected-16-multi-color | Sensitivity Label Highly Confidential Protected 16 Multi Color |
+| sensitivity-label-highly-confidential-protected-20-multi-color | Sensitivity Label Highly Confidential Protected 20 Multi Color |
+| sensitivity-label-highly-confidential-protected-24-multi-color | Sensitivity Label Highly Confidential Protected 24 Multi Color |
+| sensitivity-label-non-business-16-multi-color | Sensitivity Label Non Business 16 Multi Color |
+| sensitivity-label-non-business-20-multi-color | Sensitivity Label Non Business 20 Multi Color |
+| sensitivity-label-non-business-24-multi-color | Sensitivity Label Non Business 24 Multi Color |
+| sensitivity-label-public-16-multi-color | Sensitivity Label Public 16 Multi Color |
+| sensitivity-label-public-20-multi-color | Sensitivity Label Public 20 Multi Color |
+| sensitivity-label-public-24-multi-color | Sensitivity Label Public 24 Multi Color |
 | settings-person-16-filled | Settings Person 16 Filled |
 | settings-person-16-regular | Settings Person 16 Regular |
 | settings-person-20-filled | Settings Person 20 Filled |
@@ -1353,6 +1445,14 @@ When generating an architecture diagram:
 | table-column-brackets-16-regular | Table Column Brackets 16 Regular |
 | table-column-brackets-20-filled | Table Column Brackets 20 Filled |
 | table-column-brackets-20-regular | Table Column Brackets 20 Regular |
+| table-column-double-chevron-link-16-filled | Table Column Double Chevron Link 16 Filled |
+| table-column-double-chevron-link-16-regular | Table Column Double Chevron Link 16 Regular |
+| table-column-double-chevron-link-20-filled | Table Column Double Chevron Link 20 Filled |
+| table-column-double-chevron-link-20-regular | Table Column Double Chevron Link 20 Regular |
+| table-column-double-chevron-shortcut-16-filled | Table Column Double Chevron Shortcut 16 Filled |
+| table-column-double-chevron-shortcut-16-regular | Table Column Double Chevron Shortcut 16 Regular |
+| table-column-double-chevron-shortcut-20-filled | Table Column Double Chevron Shortcut 20 Filled |
+| table-column-double-chevron-shortcut-20-regular | Table Column Double Chevron Shortcut 20 Regular |
 | table-column-function-16-filled | Table Column Function 16 Filled |
 | table-column-function-16-regular | Table Column Function 16 Regular |
 | table-column-function-20-filled | Table Column Function 20 Filled |
@@ -1395,6 +1495,10 @@ When generating an architecture diagram:
 | table-multiple-arrow-curved-right-20-regular | Table Multiple Arrow Curved Right 20 Regular |
 | table-multiple-arrow-curved-right-new-20-filled | Table Multiple Arrow Curved Right New 20 Filled |
 | table-multiple-arrow-curved-right-new-20-regular | Table Multiple Arrow Curved Right New 20 Regular |
+| table-shortcut-16-filled | Table Shortcut 16 Filled |
+| table-shortcut-16-regular | Table Shortcut 16 Regular |
+| table-shortcut-20-filled | Table Shortcut 20 Filled |
+| table-shortcut-20-regular | Table Shortcut 20 Regular |
 | table-text-cdc-20-filled | Table Text Cdc 20 Filled |
 | table-text-cdc-20-regular | Table Text Cdc 20 Regular |
 | table-triangle-20-filled | Table Triangle 20 Filled |
@@ -1449,12 +1553,24 @@ When generating an architecture diagram:
 | trophy-prohibited-24-regular | Trophy Prohibited 24 Regular |
 | trophy-prohibited-32-filled | Trophy Prohibited 32 Filled |
 | trophy-prohibited-32-regular | Trophy Prohibited 32 Regular |
-| user-data-function | User Data Function |
-| user-data-function-40 | User Data Function 40 |
-| user-data-function-64 | User Data Function 64 |
+| user-data-functions | User Data Functions |
+| user-data-functions-40 | User Data Functions 40 |
+| user-data-functions-64 | User Data Functions 64 |
 | variable-library | Variable Library |
 | variable-library-40 | Variable Library 40 |
 | variable-library-64 | Variable Library 64 |
+| vector-16-filled | Vector 16 Filled |
+| vector-16-regular | Vector 16 Regular |
+| vector-20-filled | Vector 20 Filled |
+| vector-20-regular | Vector 20 Regular |
+| vehicle-car-multiple-16-filled | Vehicle Car Multiple 16 Filled |
+| vehicle-car-multiple-16-regular | Vehicle Car Multiple 16 Regular |
+| vehicle-car-multiple-20-filled | Vehicle Car Multiple 20 Filled |
+| vehicle-car-multiple-20-regular | Vehicle Car Multiple 20 Regular |
+| vehicle-car-multiple-off-16-filled | Vehicle Car Multiple Off 16 Filled |
+| vehicle-car-multiple-off-16-regular | Vehicle Car Multiple Off 16 Regular |
+| vehicle-car-multiple-off-20-filled | Vehicle Car Multiple Off 20 Filled |
+| vehicle-car-multiple-off-20-regular | Vehicle Car Multiple Off 20 Regular |
 | vehicle-ship-12-filled | Vehicle Ship 12 Filled |
 | vehicle-ship-12-regular | Vehicle Ship 12 Regular |
 | vehicle-subway-12-filled | Vehicle Subway 12 Filled |

@@ -18,8 +18,8 @@
 | npm publish | ⬜ Not started | |
 
 ## Icon counts (fill in after Phase 2)
-- Fabric icons: 1444
+- Fabric icons: 1560
 - Azure icons: 465
 
 ## Last full build
-2026-06-23T16:40:19.393Z
+2026-12-07T18:42:50.417Z
